@@ -7,7 +7,7 @@
       "entrypoint": "api.index:app",
       "framework": "fastapi",
       "functions": {
-        "api/index.py": { "maxDuration": 60, "includeFiles": "**", "excludeFiles": "{tests,.cache,.model_cache}/**" }
+        "api/index.py": { "maxDuration": 60, "includeFiles": "app/**" }
       }
     }
   },
