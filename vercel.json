@@ -12,7 +12,8 @@
     }
   },
   "rewrites": [
-    { "source": "/api/inngest/:path*", "destination": { "service": "frontend", "path": "/api/inngest/:path*" } },
-    { "source": "/api/:path*", "destination": { "service": "backend", "path": "/api/:path*" } }
+    { "source": "/api/inngest(.*)", "destination": { "service": "frontend" } },
+    { "source": "/api/(.*)", "destination": { "service": "backend" } },
+    { "source": "/(.*)", "destination": { "service": "frontend" } }
   ]
 }
