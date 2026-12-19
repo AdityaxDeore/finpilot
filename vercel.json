@@ -12,6 +12,7 @@
     }
   },
   "rewrites": [
+    { "source": "/__/auth/(.*)", "destination": "https://hackmatrix-3764f.firebaseapp.com/__/auth/$1" },
     { "source": "/api/inngest(.*)", "destination": { "service": "frontend" } },
     { "source": "/api/(.*)", "destination": { "service": "backend" } },
     { "source": "/(.*)", "destination": { "service": "frontend" } }
